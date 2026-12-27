@@ -15,7 +15,7 @@
     "camera-controls": "^3.1.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "framer-motion": "^14.6.0",
+    "framer-motion": "^15.0.3",
     "lucide-react": "^1.61.0",
     "next": "16.4.3",
     "react": "19.3.0",
